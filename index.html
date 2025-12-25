@@ -1,0 +1,125 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Resume Builder</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+<div class="wrap">
+  <div class="form">
+    <h3>Fill Details</h3>
+
+    <label>Full Name</label>
+    <input id="name">
+
+    <label>Email</label>
+    <input id="email">
+
+    <label>Mobile</label>
+    <input id="mobile" value="+91">
+
+    <label>Address</label>
+    <textarea id="address" rows="2"></textarea>
+
+    <label>Academic Details</label>
+    <select id="qualification">
+      <option value="">--Select--</option>
+      <option>10th</option>
+      <option>12th</option>
+      <option>Diploma</option>
+      <option>B.Tech</option>
+      <option>MCA</option>
+      <option>M.Tech</option>
+      <option>Others</option>
+    </select>
+
+    <label>Skills (Multiple)</label>
+    <select id="skills" multiple size="6">
+    <option>C</option>
+    <option>C++</option>
+    <option>Java</option>
+    <option>Python</option>
+    <option>HTML</option>
+    <option>CSS</option>
+    <option>JavaScript</option>
+    <option>SQL</option>
+    <option>PHP</option>
+    <option>React Js</option>
+    <option>MongoDB</option>
+    <option>BootStrap</option>
+    <option>Others</option>
+
+
+
+    </select>
+
+    <label>Projects (one per line)</label>
+    <textarea id="projects" rows="3"></textarea>
+
+    <label>About You</label>
+    <textarea id="about" rows="3"></textarea>
+
+    <label>Work Experience (optional)</label>
+    <textarea id="experience" rows="3"></textarea>
+
+    <label>LinkedIn</label>
+    <input id="linkedin">
+
+    <label>GitHub</label>
+    <input id="github">
+
+    <button id="gen" class="btn">Generate Resume</button>
+    <button id="down" class="btn">Download PDF</button>
+  </div>
+
+
+  <div class="preview" id="preview">
+    <h1 class="res">Resume</h1>
+    <div id="resumeContent">
+
+      <div class="title" id="r_name">Your Name</div>
+      <div id="r_contact" ></div>
+
+      <div class="small">Qualification</div>
+      <div id="r_qualification"></div>
+
+      <div class="small">Skills</div>
+      <ul id="r_skills"></ul>
+
+      <div class="small">Projects</div>
+      <ul id="r_projects"></ul>
+
+      <div class="small">About Me</div>
+      <div id="r_about"></div>
+
+      <div class="small">Work Experience</div>
+      <ul id="r_experience"></ul>
+
+      <div class="small">Social Links</div>
+      <ul id="r_links"></ul>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
